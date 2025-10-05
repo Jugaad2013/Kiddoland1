@@ -1,0 +1,39 @@
+html{
+    scroll-padding-top: 100px;
+}
+body{
+    text-align: center;
+    padding-top: 50px;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: bisque;
+    padding: 20px;
+    border-radius: 0 0 10px 10px;
+    margin-bottom: 20px;
+    z-index:1000px;
+}
+.navbar a{
+    text-decoration: none;
+    color: darkblue;
+    background-color: white;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 10px;
+}
+.navbar a:hover{
+    background-color: crimson;
+    color: white;
+    text-decoration: underline;
+}
+#coding{
+    margin:100px;
+}
+.social-icons{
+    display: flex;
+    margin:20px;
+    justify-content: center;
+    gap: 15px;
+}
